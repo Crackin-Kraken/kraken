@@ -1,0 +1,13 @@
+diff --git a/src/shared/build.cmake b/src/shared/build.cmake
+index b18e625..3f289db 100644
+--- a/src/shared/build.cmake
++++ b/src/shared/build.cmake
+@@ -46,7 +46,7 @@ target_compile_definitions(xava-shared PRIVATE ${ADDITIONAL_SHARED_DEFINITIONS})
+ target_include_directories(xava-shared PRIVATE
+   "${ADDITIONAL_SHARED_INCLUDE_DIRS}" lib/iniparser/src lib/x-watcher)
+ 
+-install(TARGETS xava-shared DESTINATION lib)
++install(TARGETS xava-shared DESTINATION lib64)
+ 
+ find_and_copy_dlls(xava-shared)
+ 

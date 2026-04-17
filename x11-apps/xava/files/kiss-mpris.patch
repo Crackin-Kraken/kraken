@@ -1,0 +1,12 @@
+diff --git a/lib/kiss-mpris-properties/src/CMakeLists.txt b/lib/kiss-mpris-properties/src/CMakeLists.txt
+index 714a784..f6e14c6 100644
+--- a/lib/kiss-mpris-properties/src/CMakeLists.txt
++++ b/lib/kiss-mpris-properties/src/CMakeLists.txt
+@@ -7,6 +7,6 @@ target_link_libraries(kiss-mpris      PRIVATE "${DBUS_LIBRARIES}")
+ target_link_directories(kiss-mpris    PRIVATE "${DBUS_LIBRARY_DIRS}")
+ target_include_directories(kiss-mpris PRIVATE "${DBUS_INCLUDE_DIRS}")
+ 
+-install(TARGETS kiss-mpris DESTINATION lib)
++install(TARGETS kiss-mpris DESTINATION lib64)
+ install(FILES kiss-mpris.h DESTINATION include)
+ 

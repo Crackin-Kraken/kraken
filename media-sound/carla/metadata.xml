@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<use>
+		<flag name="extra_samplers">support for extra samplers</flag>
+		<flag name="vst3">vst3 support</flag>
+	</use>
+</pkgmetadata>

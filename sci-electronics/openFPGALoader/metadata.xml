@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<use>
+		<flag name="cmsis-dap">Enable CMSIS-DAP support</flag>
+		<flag name="plugdev">Require user to be in plugdev group to access device ports</flag>
+		<flag name="static">Build statically linked</flag>
+		<flag name="udev">Build with udev support</flag>
+	</use>
+</pkgmetadata>

@@ -17,7 +17,8 @@ RDEPEND=">=dev-lang/python-3.9
 	dev-libs/boost
 	dev-cpp/eigen"
 
-DEPEND="${RDEPEND}"
+DEPEND="${RDEPEND}
+		sci-electronics/apicula"
 BDEPEND=""
 
 src_configure() {
